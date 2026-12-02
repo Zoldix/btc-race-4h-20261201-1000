@@ -29,6 +29,16 @@ grade-local on the 29 Nov edition):
   the current window's rally structure, and a down-drift race window
   would pay less; reported honestly, not hidden).
 
+Official grade-local (kit, 2 Dec 2026, process driver):
+  net PnL 30.248169 USDC, 51 trades, win rate 0.300, max drawdown
+  0.006775088, exposure 0.474247593, per-bar Sharpe 0.048278570
+  (the H23 gate uses the hourly Sharpe, 0.423, not this per-bar figure),
+  fees 2.412596 USDC; at 2x fees net PnL 27.823133 USDC; 1 order
+  rejected; guardrails met (trades ok, symbols ok, drawdown ok).
+  Cold-start 240-bar slices (trade counts): [26, 26, 32, 26, 23, 34],
+  minimum 23, so the >=20-trade race guardrail clears in every regime
+  the dev window shows (flat, drifting, and rallying alike).
+
 Deterministic: no clock, no network, no randomness, no files outside the
 repo. State is the two EMAs, the open churn lot, the churn schedule and
 the filled-trade count (counted from the batch fills, which lag one bar
